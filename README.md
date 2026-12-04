@@ -8,7 +8,7 @@ prices of seven sportsbooks side by side, game by game**: Betcris, Heritage, Bet
 William Hill and Everygame. Moneyline, spread and total, in American and decimal odds, plus **the public betting
 split** on each market.
 
-→ **[Get the full dataset](https://sportsdataolivier.gumroad.com/l/rnlhra?utm_source=github&utm_medium=readme&utm_campaign=wnba_oc&utm_content=hero)** — 2,034 games, 18 May 2018 to 29 July 2026 · also on [Whop](https://whop.com/oliviersportsdata/wnba-opening-closing-odds-7-books-opening-line-2018-2026/?utm_source=github&utm_medium=readme&utm_campaign=wnba_oc&utm_content=whop_hero)
+→ **[Get the full dataset on Whop](https://whop.com/oliviersportsdata/wnba-opening-closing-odds-7-books-opening-line-2018-2026/?utm_source=github&utm_medium=readme&utm_campaign=wnba_oc&utm_content=whop_hero)** — 2,034 games, 18 May 2018 to 29 July 2026 · also on [Gumroad](https://sportsdataolivier.gumroad.com/l/rnlhra?utm_source=github&utm_medium=readme&utm_campaign=wnba_oc&utm_content=hero)
 
 This repository holds the sample (`sample/`) and the *Verify before you buy* notebook (`WNBA_Verify_Before_You_Buy.ipynb`, results shown). The sample is cut from the full file: the same 137 columns, the rows copied byte for byte.
 
@@ -137,7 +137,7 @@ PASS or FAIL: [on Kaggle](https://www.kaggle.com/code/oliviersportsdata/wnba-mul
 | Columns | 137 | 137 |
 | Files | 1 CSV + README | 1 CSV + README |
 
-→ **[Get the full dataset on Gumroad](https://sportsdataolivier.gumroad.com/l/rnlhra?utm_source=github&utm_medium=readme&utm_campaign=wnba_oc&utm_content=footer)** · also on [Whop](https://whop.com/oliviersportsdata/wnba-opening-closing-odds-7-books-opening-line-2018-2026/?utm_source=github&utm_medium=readme&utm_campaign=wnba_oc&utm_content=whop_footer)
+→ **[Get the full dataset on Whop](https://whop.com/oliviersportsdata/wnba-opening-closing-odds-7-books-opening-line-2018-2026/?utm_source=github&utm_medium=readme&utm_campaign=wnba_oc&utm_content=whop_footer)** · also on [Gumroad](https://sportsdataolivier.gumroad.com/l/rnlhra?utm_source=github&utm_medium=readme&utm_campaign=wnba_oc&utm_content=footer)
 
 ---
 
